@@ -1,4 +1,5 @@
-import { useEffect, useRef, useCallback, Component, ErrorInfo, ReactNode } from 'react';
+import { useEffect, useRef, Component } from 'react';
+import type { ErrorInfo, ReactNode } from 'react';
 import { AppProvider, useApp } from '@/context/AppContext';
 import LandingPage from '@/components/LandingPage';
 import LoginView from '@/components/LoginView';

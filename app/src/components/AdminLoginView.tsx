@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Shield, Loader2, ArrowLeft, Lock } from 'lucide-react';
+import { Shield, Loader2, ArrowLeft } from 'lucide-react';
 import { useApp } from '@/context/AppContext';
 
 export default function AdminLoginView() {

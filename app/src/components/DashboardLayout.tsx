@@ -2,7 +2,7 @@ import React from 'react';
 import {
   Activity, Pill, FlaskConical, StickyNote, AlertTriangle, User,
   Stethoscope, ClipboardList, PackageCheck, HeartPulse, FileText,
-  Plus, CheckCircle2, Syringe, ShieldCheck, TestTube2,
+  CheckCircle2, Syringe, ShieldCheck, TestTube2,
 } from 'lucide-react';
 import { useApp } from '@/context/AppContext';
 import Header from './Header';
@@ -48,11 +48,10 @@ function StatusBadge({ status }: { status: string }) {
 }
 
 // ── Role-specific quick action buttons shown above tabs ───────────────────────
-function RoleActionBar({ roleCode, patient, dispatch, theme }: {
+function RoleActionBar({ roleCode, patient, dispatch }: {
   roleCode: string;
   patient: any;
   dispatch: any;
-  theme: any;
 }) {
   if (!patient) return null;
 

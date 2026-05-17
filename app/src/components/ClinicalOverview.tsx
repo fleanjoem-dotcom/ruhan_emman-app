@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import {
   Users, AlertTriangle, HeartPulse, FlaskConical, Pill,
-  Stethoscope, Activity, Clock, CheckCircle2, TrendingUp,
+  Stethoscope, Activity, Clock, CheckCircle2,
   ChevronRight, User, Syringe, PackageCheck, StickyNote,
 } from 'lucide-react';
 import { useApp } from '@/context/AppContext';
